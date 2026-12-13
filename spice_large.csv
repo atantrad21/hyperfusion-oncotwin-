@@ -1,0 +1,3 @@
+N,n_elements,spice_s,max_rel_err_py_vs_spice,note
+128,82048.0,27.6,4.938193641471042e-09,
+256,,240.2,,"Command '['ngspice', '-b', 'spice/xbar_256_big.cir']' timed out after 240 second"
